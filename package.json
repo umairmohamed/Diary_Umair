@@ -1,0 +1,21 @@
+{
+  "name": "diary-app",
+  "version": "1.0.1",
+  "description": "A modern diary application with LocalStorage persistence.",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  },
+  "keywords": [
+    "diary",
+    "localstorage",
+    "calendar",
+    "modern"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

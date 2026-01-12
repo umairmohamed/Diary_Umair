@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sky Diary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Header -->
+    <header class="glass-header">
+      <div class="wrap topbar">
+        <h1 class="logo">Sky Diary</h1>
+        <div class="header-controls">
+          <div id="profile-chip" class="profile-chip" tabindex="0">
+            <span id="profile-name">User</span>
+            <img id="profile-avatar" src="https://ui-avatars.com/api/?name=User&background=0d47a1&color=fff" alt="Profile" />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main id="main-content" class="wrap fade-in">
+      <!-- Views will be injected here -->
+    </main>
+
+    <!-- Navigation / FAB -->
+    <div class="fab-container">
+      <button id="fab-add" class="fab ripple" aria-label="Add Entry">
+        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 0 24 24" width="24px" fill="#ffffff"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Profile Modal -->
+  <dialog id="profile-modal" class="glass-modal">
+    <div class="modal-content">
+      <h2>Edit Profile</h2>
+      <div class="form-group">
+        <label for="profile-name-input">Name</label>
+        <input type="text" id="profile-name-input" placeholder="Your Name" />
+      </div>
+      <div class="form-group">
+        <label for="profile-avatar-input">Avatar URL</label>
+        <input type="text" id="profile-avatar-input" placeholder="https://example.com/avatar.jpg" />
+      </div>
+      <div class="modal-actions">
+        <button id="profile-cancel-btn" class="btn secondary">Cancel</button>
+        <button id="profile-save-btn" class="btn primary">Save Profile</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="src/app.js"></script>
+</body>
+</html>
